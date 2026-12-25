@@ -6,7 +6,7 @@
 
 ---
 
-# Warm-ups: the six verses
+# Warm-ups: the seven verses
 
 *Start here. Each verse is three lines; the grammar is plain and the words recur. Say them aloud &mdash; stress on the second-to-last syllable.*
 
@@ -59,6 +59,16 @@
 | *Veri'ley, nurela na yukil?* | why-from-the-heart, · rain · within · your-Self? | Why, from the heart, do you weep? |
 | *Nava narael ala na yukin.* | *(kept)* · silent-love · dwells · within · my-Self | A silent love dwelt within me, and I carry it still. |
 | *Ela naraliva sera zwa yukil.* | *(coming)* · star · speaks · toward · your-Self | A star will speak to you. |
+
+## Verse VII
+
+*Speaking is* sera*, listening is* sara &mdash; the moving e and the held a. To listen you have to hold still, and only the still ear reaches the* yuki'zu*, the voice of what is kept inside.*
+
+| Vhargh'zu | word by word | meaning |
+|---|---|---|
+| *Sera arala, sara vei.* | speaks · always, · listens · not | Speaking, always; listening, not. |
+| *Seri sera; sari, zwala.* | mouth · speaks; · ear, · hush | The mouth speaks; the ear, a hush. |
+| *Sari sara yuki'zu.* | ear · listens · voice-of-the-Self | The ear listens to the voice of the Self. |
 
 ---
 
