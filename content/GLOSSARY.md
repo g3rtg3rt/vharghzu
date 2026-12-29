@@ -225,6 +225,10 @@ Stress: *SI-na'ri, TU-san'si, OJ-sam'ri, SJIEN-de'ri, A-sem'ri, ni-fjier-TE-ni'r
 | valou | VA-lou | earth, ground | *val*, to lean on |
 | arvalou | ar-VA-lou | the world | the ground always there |
 | arval | AR-val | tree | what stands and lasts |
+| arveri | ar-VE-ri | branch | the tree's lasting open hand |
+| livari | li-VA-ri | leaf | the part that works the light |
+| livali | li-VA-li | flower | the glad light that opens and fades |
+| livanura | li-va-NU-ra | fruit | the ripened juice of light |
 
 ---
 

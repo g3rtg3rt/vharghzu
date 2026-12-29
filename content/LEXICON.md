@@ -1,6 +1,6 @@
 # Vhargh'zu: a lexicon
 
-*Last updated 2026-12-23.*
+*Last updated 2026-12-30.*
 
 **Vhargh'zu** (G), "the voice of what is kept inside", is a poetic language for feelings and the inner world: soft-spoken and melodic, somewhere between Tolkien's Elvish and High Valyrian.
 
@@ -232,6 +232,10 @@ The outer world is built from the same roots as the inner one. Words confirmed b
 | **valou** | earth, ground | *val*, to lean on | N |
 | **arvalou** | the world | *ar* + *valou*, the ground that is always there | N |
 | **arval** | tree | *ar* + *val*, what stands and lasts | N |
+| **arveri** | branch | *ar* + *veri*, the tree's lasting open hand | N |
+| **livari** | leaf | *liva* + *-ri*, the part that works the light | N |
+| **livali** | flower | *liva* + *-li*, the glad light that opens and fades | N |
+| **livanura** | fruit | *liva* + *nura*, the ripened juice of light | N |
 
 ### Body
 
@@ -446,7 +450,7 @@ The stressed syllable is in capitals.
 | Verbs | A-la, E-la, SA-ra, SE-ra, VA-ra, VE-ra, NA-va, NE-va, SI-na'ri, SI-ne'ri, SI-na'li, TU-san'si, TU-sen'si, TU-san'li, OJ-sam'ri, OJ-sam'si, OJ-sam'li, SJIEN-de'ri, SJIEN-de'si, SJIEN-de'li, A-sem'ri, A-sem'si, A-sem'li, ni-fjier-TE-ni'ri, ni-fjier-TE-ni'si, ni-fjier-TE-ni'li, e-SHER-ny'ri, e-SHER-ny'si, e-SHER-ny'li, i-SHER-ny'ri, i-SHER-ny'si, i-SHER-ny'li, VJIER-na'ri, VJIER-na'si, VJIER-na'li |
 | Self and others | YU-kin, YU-kil, YU-kir, yu-KI-nel |
 | Small words | na, zwa, o, vei, né, ni, quen, taj, a-RA-la, na-VE-la, VE-ri'le, VE-ri'ley |
-| Nature | NE-rou, LI-va, vei-LI-va, li-NE-ra, i-sa-NE-rou, na-ra-LI-va, NA-ra, vei-NA-ra, NE-ra, NU-ra, nu-RE-la, nu-RE-vi, NU-roo, ZWA-la, ZWA-loo, ZWE-la, zwe-LA-si, VA-lou, ar-VA-lou, AR-val |
+| Nature | NE-rou, LI-va, vei-LI-va, li-NE-ra, i-sa-NE-rou, na-ra-LI-va, NA-ra, vei-NA-ra, NE-ra, NU-ra, nu-RE-la, nu-RE-vi, NU-roo, ZWA-la, ZWA-loo, ZWE-la, zwe-LA-si, VA-lou, ar-VA-lou, AR-val, ar-VE-ri, li-VA-ri, li-VA-li, li-va-NU-ra |
 | Body | TSA-rou, I-sa, SA-ri, SE-ri, VA-ri, VE-ri, ZWA-ri, e-LA-ri, ar-TSA-rou, nu-RI-sa, nu-ra-NE-ra, ar-VA-ra |
 | Crown and king | ar-LI-va, ar-VA-roo |
 | People and home | AE-nus, NAE-nus, PAE-nus, MEL-jo, tsa-ri-NI-pe |
